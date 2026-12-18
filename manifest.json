@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "CleanWeb RU",
+  "version": "0.1.0",
+  "description": "Removes contract military service ads on Russian websites",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "index.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.mail.ru/*", "*://*.ya.ru/*"],
+      "js": ["src/content/index.ts"]
+    }
+  ]
+}
+
