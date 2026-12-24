@@ -7,7 +7,7 @@ function App() {
 
 
   return (
-    <main className='w-[340px] bg-slate-950 text-slate-100 flex flex-col gap-4 select-none'>
+    <main className='w-[900px] bg-slate-950 text-slate-100 flex flex-col gap-4 select-none'>
 
 
       <header className='flex justify-center items-center border border-red-500'>

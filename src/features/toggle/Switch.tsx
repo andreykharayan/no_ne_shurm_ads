@@ -6,7 +6,7 @@ export const Switch = (): React.JSX.Element => {
     return (
         <div>
             {
-                SITES_CONFIG.map((site) => (
+                SITES_CONFIG.map((site, index) => (
                     <div key={site.id}>
                     <span>{site.name}</span>
                     </div>                        
