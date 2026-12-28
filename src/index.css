@@ -1,6 +1,19 @@
 @import "tailwindcss";
 
 
+@font-face {
+  font-family: 'Folders';
+  src: url('./fonts/Folders.woff2') format('woff2'),
+       url('./fonts/Folders.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-folders: "Folders", cursive;
+}
+
 :root {
   --text: #6b6375;
   --text-h: #08060d;
