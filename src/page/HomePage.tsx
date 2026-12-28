@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Switch } from "../features/toggle/Switch";
 import { useMailRuStore } from "../entities/mailru/MailRuTheThing";
 
@@ -11,14 +11,6 @@ export const HomePage = (): React.JSX.Element => {
     const isOpen: boolean = mode === "open";
 
     const [hideAdBanners, setHideAdBanners] = useState(false);
-
-    useEffect(() => {
-
-        chrome.storage?.local.get(['mailruHideAdBanners'], (res) => {
-            setHideAdBanners(Boolean(res.mailruHideAdBanners));
-        });
-
-    }, []);
 
     const handleToggleBanners = (e: React.ChangeEvent<HTMLInputElement>) => {
         const isChecked = e.target.checked;
