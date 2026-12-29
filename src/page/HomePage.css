@@ -2,12 +2,12 @@
 
 
 .bubble_switcher {
-    width: 51px;
-    height: 31px;
+    width: 44px;
+    height: 24px;
 
     position: relative;
     display: inline-block;
-    cursor: pointer;    
+    cursor: pointer; 
 }
 
 
@@ -25,6 +25,7 @@
     background-color: #e9e9ea;
     transition: background-color 0.3s ease;
     inset: 0;
+    box-shadow: inset 0 6px 16px -2px rgba(120, 53, 15, 0.22), 0 1px 0 rgba(255, 255, 255, 0.7);
 }
 
 
@@ -33,8 +34,8 @@
     position: absolute;
     top: 2px;
     left: 2px;
-    width: 27px;
-    height: 27px;
+    width: 20px;
+    height: 20px;
     border-radius: 50%;
     background-color: #ffffff;
     box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15), 0 1px 1px rgba(0, 0, 0, 0.16);
@@ -50,7 +51,7 @@
 }
 
 .bubble_switcher:active .bubble_slider::after {
-    width: 30px;
+    width: 23px;
 }
 
 .bubble_switcher input:checked:active + .bubble_slider::after {

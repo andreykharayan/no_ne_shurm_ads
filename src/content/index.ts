@@ -1,10 +1,19 @@
 
 const AD_SELECTORS = [
-  '.tgb-wrapper__trap',
-  'div[class*="tgb-wrapper"]',
-  '.mailru-visibility-check',
-  'div[id^="trg-b-"]',
-  'div[id^="yandex_ad_"]',
+    '.tgb-wrapper__trap',
+    'div[class*="tgb-wrapper"]',
+    '.mailru-visibility-check',
+    'div[id^="trg-b-"]',
+    'div[id^="yandex_ad_"]',
+    'article[data-testid="card-rtb"]',
+    'article[aria-label="Карточка рекламы"]',
+    'article[class*="card_rtb"]',
+    '[data-testid="card-rtb-ad"]',
+
+
+    '.letter-list-item-adv',
+    'div[class*="letter-list-item-adv"]',
+
 ];
 
 let observer: MutationObserver | null = null
@@ -17,7 +26,13 @@ export function findAndHideAds(root: ParentNode = document): number {
         const elements = root.querySelectorAll<HTMLElement>(selector);
 
         elements.forEach((el) => {
-            const target = el.closest<HTMLElement>('.tgb-wrapper__trap, .tgb-wrapper__container') || el;
+            const target = el.closest<HTMLElement>(
+                `.tgb-wrapper__trap, .tgb-wrapper__container, 
+                article[data-testid="card-rtb"], article[class*="card_rtb"],
+                .letter-list-item-adv`
+            ) || el;
+
+            console.log(target);
 
             if (target.dataset.adChecked !== "true") {
                 target.dataset.adChecked = 'true';

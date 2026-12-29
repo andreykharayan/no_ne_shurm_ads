@@ -1,0 +1,23 @@
+{
+    "world_config": {
+        "condition": true
+    },
+
+    "ru_config": {
+
+        "mailru": {
+            "hide_banners": true,
+            "hide_windows": true,
+            "hide_news": true,
+            "minimalizm": false
+        }
+
+    },
+
+    "user_settings": {
+        "theme": 1,
+        "language": "ru"
+    },
+
+    "extension_mode": 1
+}
