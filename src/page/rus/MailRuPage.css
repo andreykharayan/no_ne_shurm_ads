@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+
+.bubble_switcher {
+    width: 44px;
+    height: 24px;
+
+    position: relative;
+    display: inline-block;
+    cursor: pointer; 
+}
+
+
+.bubble_switcher input {
+    
+    width: 0;
+    height: 0;
+    opacity: 0;
+
+}
+
+.bubble_switcher .bubble_slider {
+    position: absolute;
+    border-radius: 1.5em;
+    background-color: #e9e9ea;
+    transition: background-color 0.3s ease;
+    inset: 0;
+    box-shadow: inset 0 6px 16px -2px rgba(120, 53, 15, 0.22), 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+
+.bubble_switcher .bubble_slider::after {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15), 0 1px 1px rgba(0, 0, 0, 0.16);
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.5, 1), width 0.2s ease;
+}
+
+.bubble_switcher input:checked + .bubble_slider {
+    background-color: #34c759;
+}
+
+.bubble_switcher input:checked + .bubble_slider::after {
+    transform: translateX(20px);
+}
+
+.bubble_switcher:active .bubble_slider::after {
+    width: 23px;
+}
+
+.bubble_switcher input:checked:active + .bubble_slider::after {
+    transform: translateX(17px);
+}
+
+.bubble_switcher input:disabled + .bubble_slider {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
